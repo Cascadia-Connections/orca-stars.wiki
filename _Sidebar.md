@@ -4,5 +4,5 @@
 - [Product Backlog](https://github.com/Cascadia-Connections/orca-stars/wiki/Product-Backlog)
 
 ## Documents
-- OrcaStars Checklist
-- OrcaStars Flyer
+- [OrcaStars Checklist](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Checklist)
+- [OrcaStars Flyer](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Flyer)
