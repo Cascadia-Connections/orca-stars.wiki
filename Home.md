@@ -6,5 +6,3 @@ The Web Application will contain the follow:
 
 * A web form that OrcaStar Conservancy users can enter data into
 * A database that stores all approved OrcaStar businesses
-
-Test TEst
