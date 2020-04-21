@@ -1,3 +1,3 @@
 # OrcaStars Checklist
 [[images/OrcaStarsChecklist.jpg]]
-Here is a [link text](documents/OrcaStarsChecklist.docx "direct link to the OrcaStars Checklist")
+Here is a [direct link to the OrcaStars Checklist](documents/OrcaStarsChecklist.docx "OrcaStarsChecklist")
