@@ -1,4 +1,0 @@
-# OrcaStars Flyer
-[[images/OrcaStarsFlyer_a.jpg]]
-[[images/OrcaStarsFlyer_a.jpg]]
-Here is a [link text](documents/OrcaStarsFlyer.pdf "direct link to the OrcaStars Flyer") 
