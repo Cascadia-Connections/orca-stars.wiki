@@ -7,4 +7,4 @@
 ## Documents
 - [OrcaStars Checklist](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Checklist)
 - [OrcaStars Flyer](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Flyer)
-- [Terms and Conditions when applying for OrcaStars Conservancy Status](https://github.com/Cascadia-Connections/orca-stars/wiki/ProductTermsAndConditions)
+- [Terms and Conditions](https://github.com/Cascadia-Connections/orca-stars/wiki/ProductTermsAndConditions)
