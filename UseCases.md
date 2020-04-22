@@ -1,0 +1,33 @@
+# Use Cases
+
+1) View Orcastar businesses
+
+Precondition - None
+
+Description - When the Web Application is opened, a list of all verified Orcastar businesses should be shown.
+
+Postcondition - All businesses show in order of proximity to the user, then alphabetically.
+
+Exception - If the user changes the order they want the businesses displayed, it will be ordered accordingly.
+
+
+2) Search for businesses
+
+Precondition - None
+
+Description - The user enters a search, and all businesses that match are displayed.
+
+Postcondition - Businesses are displayed in order of best match, and then proximity to the user.
+
+Exception - If the user doesn’t put in a query, they will be prompted to do so.
+
+
+3) Apply for Orcastar verification
+
+Precondition - None
+
+Description - A business enters information about their business, and applies for Orcastar verification.
+
+Postcondition - A message is sent to the Orcastar administrator in charge of applications that a new application is available.
+
+Exception - If the application is incomplete the business will be prompted to enter the missing information.

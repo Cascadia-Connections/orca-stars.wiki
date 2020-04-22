@@ -2,7 +2,9 @@
 - [Home](https://github.com/Cascadia-Connections/orca-stars/wiki)
 - [OrcaStars Web Applications Screenshots](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Web-Application-Screenshots)
 - [Product Backlog](https://github.com/Cascadia-Connections/orca-stars/wiki/Product-Backlog)
+- [Use Cases](https://github.com/Cascadia-Connections/orca-stars/wiki/UseCases)
 
 ## Documents
 - [OrcaStars Checklist](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Checklist)
 - [OrcaStars Flyer](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Flyer)
+- [Terms and Conditions when applying for OrcaStars Conservancy Status](https://github.com/Cascadia-Connections/orca-stars/wiki/ProductTermsAndConditions)
