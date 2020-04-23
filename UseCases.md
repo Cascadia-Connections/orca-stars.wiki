@@ -1,13 +1,12 @@
 # Use Cases
 |Use Case 1 - View Orcastar Businesses|
-|-------------------------------------|
+|------------|-------------------------|
 |Precondition|None|
-|-----------------|
-|Postcondition|All businesses show in order of proximity to the user, then alphabetically.
-|
-|-----------------|
+|------------|----|
+|Postcondition|All businesses show in order of proximity to the user, then alphabetically.|
+|------------|----|
 |Exception|If the user changes the order they want the businesses displayed, it will be ordered accordingly.|
-|-----------------|
+|------------|----|
 
 2) Search for businesses
 
