@@ -9,4 +9,5 @@
 |Acceptance Criteria|I can create a basic search to look up different businesses.|
 
 |User Story 3|As a business owner, I would like to apply for my business to be Orca Star Verified through some sort of form on the app.|
+|----------|------------------------|
 |Acceptance Criteria|I can fill out a form to apply for Orca Stars Verified businesses.|
