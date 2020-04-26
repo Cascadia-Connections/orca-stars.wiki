@@ -1,4 +1,3 @@
-# Terms and Conditions
 Terms and Conditions ("Terms")
 
 Last updated: (22nd April 2020)
