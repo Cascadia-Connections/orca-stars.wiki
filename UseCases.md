@@ -5,6 +5,7 @@
 |Postcondition|All businesses show in order of proximity to the user, then alphabetically.|
 |Exception|If the user changes the order they want the businesses displayed, it will be ordered accordingly.|
 
+
 |Use Case 2|Search for Businesses|
 |----------|------------------------|
 |Precondition|None|
