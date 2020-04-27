@@ -7,13 +7,13 @@
 
 
 
-|5.|Login Authentication Controller|Web application users need a login and password to use the application| - Will 
-|6.|Login View Model|| - Matin
-|7.|Web Application Controller Business Model|Getting the Controller working| - Nathan
-|9.|Fix github files|Hide the debug folder| - Edmund
+|5.|Login Authentication Controller|Web application users need a login and password to use the application - Will| 
+|6.|Login View Model|Creating the view models for the login in view - Matin| 
+|7.|Web Application Controller Business Model|Getting the Controller working - Nathan|
+|9.|Fix github files|Hide the debug folder - Edmund|
 |9.|Logo Bogus seed|How the images will be seeded into the database|
 |10.|Business data|How it gets incorporated into the database|
-|11.|Fix database|Getting right datatype| - Madelyn
+|11.|Fix database|Getting right datatype- Madelyn|
 |12.|business page|when accessing as an admin, show the businesses|
 
 
