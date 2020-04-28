@@ -17,3 +17,7 @@
 |User Story 5|As a user/administrator of the web application, I want to be able to take a business applicaiton form and enter in their information into the web application, and when I process the data it gets updated and added to the database.|
 |----------|------------------------|
 |Acceptance Criteria|I can enter in information on a web form and when I have hit submit, that data get processed and stored into a database.|
+
+|User Story 6|As a business owner, I would like to be able to have access to an application form for OrcaStar Conservancy status and be able to either complete this online or print out and fill out.|
+|----------|------------------------|
+|Acceptance Criteria|I will be able to click on a link to download the OrcaStars Convervancy Checklist form or to be able to fill in the details online and send this to the OrcaStars team.|
