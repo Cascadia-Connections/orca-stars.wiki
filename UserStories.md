@@ -9,3 +9,11 @@
 |User Story 3|As a business owner, I would like to apply for my business to be Orca Star Verified through some sort of form on the app.|
 |----------|------------------------|
 |Acceptance Criteria|I can fill out a form to apply for Orca Stars Verified businesses.|
+
+|User Story 4|As a user/administrator of the web application, I want the application to be secured behind a login screen so that only those with a login and password can access the application.|
+|----------|------------------------|
+|Acceptance Criteria|I can fill enter in a user name and password to access the web application.|
+
+|User Story 5|As a user/administrator of the web application, I want to be able to take a business applicaiton form and enter in their information into the web application, and when I process the data it gets updated and added to the database.|
+|----------|------------------------|
+|Acceptance Criteria|I can enter in information on a web form and when I have hit submit, that data get processed and stored into a database.|
