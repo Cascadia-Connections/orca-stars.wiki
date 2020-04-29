@@ -14,7 +14,7 @@
 |----------|------------------------|
 |Acceptance Criteria|I can fill enter in a user name and password to access the web application.|
 
-|User Story 5|As a user/administrator of the web application, I want to be able to take a business applicaiton form and enter in their information into the web application, and when I process the data it gets updated and added to the database.|
+|User Story 5|As a user/administrator of the web application, I want to be able to take a business application form and enter in their information into the web application, and when I process the data it gets updated and added to the database.|
 |----------|------------------------|
 |Acceptance Criteria|I can enter in information on a web form and when I have hit submit, that data get processed and stored into a database.|
 
