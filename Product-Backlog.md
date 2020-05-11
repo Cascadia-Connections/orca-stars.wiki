@@ -12,7 +12,7 @@
 |10.|Find and use appropriate database datatypes|Investigate and research the use of appropriate data types for the data in our database|Madelyn|In Progress|
 |11.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|TBC|
 |12.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
-|13.|API integration with Android app|The web application communicates with the Android app to share data|Unassigned|TBC|
+|1.|API integration with Android app|The web application communicates with the Android app to share data|Unassigned|TBC|
 |14.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|In Progress|
 |15.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
 |16.|Fix github files|Hide the debug folder so that future GitHub Pull Requests don't pull unnecessary files|Edmund|Completed|
