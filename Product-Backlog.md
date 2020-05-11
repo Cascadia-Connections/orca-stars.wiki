@@ -7,13 +7,13 @@
 |5.|Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
 |6.|Login Authentication Controller|Controller to form the basis for the Web Application's Login screen|Will|Completed|
 |7.|Login View Model|The View Model to form the basis for the Web Application's Login screen|Matin|Completed|
-|8.|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application||TBC|
-|9.|Research into image storage with Database|Research on the use of BOGUS to handle the use of business logos with the database of the web application||TBC|
+|8.|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Unassigned|TBC|
+|9.|Research into image storage with Database|Research on the use of BOGUS to handle the use of business logos with the database of the web application|Unassigned|TBC|
 |10.|Find and use appropriate database datatypes|Investigate and research the use of appropriate data types for the data in our database|Madelyn|In Progress|
-|11.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members||TBC|
-|12.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status||TBC|
+|11.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|TBC|
+|12.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
 |13.|API integration with Android app|The web application communicates with the Android app to share data||TBC|
 |14.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|In Progress|
-|15.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.||TBC|
+|15.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
 |16.|Fix github files|Hide the debug folder so that future GitHub Pull Requests don't pull unnecessary files|Edmund|Completed|
 |17.|Learn TDD|Learning how TDD is used in Web Applications with the goal to be confident enough to apply TDD to the OrcaStars Web Application in a future issue|Edmund|In Progress|
