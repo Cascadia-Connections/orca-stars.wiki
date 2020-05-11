@@ -4,10 +4,10 @@
 |2.|Web Application Controller Business Model|Getting the Web Application's Web Form controller functionality to work with the corresponding View Model|Nathan|In Progress|
 |3.|Business Database|A database that will hold all the business data for all approved OrcaStars verified businesses.|Madelyn|In Progress|
 |4.|API integration with Android app|The web application communicates with the Android app to share data|Unassigned|TBC|
-|5.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
-|6.|Logo Icon appearing on confirm form|When confirming Business details on web form, the confirm page shows the icon of the logo|Unassigned|TBC|
-|7.|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Unassigned|TBC|
-|8.|Logo and image watermarks|Logos and images used in the Web Application will need a watermark over them for the time being, to indicate that OrcaStars is using a watermark until they get formal approval for using them from the businesses|Unassigned|TBC|
+|5.|Logo Icon appearing on confirm form|When confirming Business details on web form, the confirm page shows the icon of the logo|Unassigned|TBC|
+|6.|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Unassigned|TBC|
+|7.|Logo and image watermarks|Logos and images used in the Web Application will need a watermark over them for the time being, to indicate that OrcaStars is using a watermark until they get formal approval for using them from the businesses|Unassigned|TBC|
+|8.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
 |9.|Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
 |10.|Login Authentication Controller|Controller to form the basis for the Web Application's Login screen|Will|Completed|
 |11.|Login View Model|The View Model to form the basis for the Web Application's Login screen|Matin|Completed|
