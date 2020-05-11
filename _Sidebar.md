@@ -1,3 +1,4 @@
+[[https://raw.githubusercontent.com/MobileApps-Cascadia/orca-stars-android/develop/OrcaStars/app/src/main/res/drawable/orca_stars48.png]]
 ## Overview
 - [Home](https://github.com/Cascadia-Connections/orca-stars/wiki)
 - [OrcaStars Web Applications Screenshots](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Web-Application-Screenshots)
