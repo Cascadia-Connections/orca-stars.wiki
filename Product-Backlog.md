@@ -2,16 +2,16 @@
 |--------|------------|-----------|-----------|------|
 |1.|Business Database|A database that will hold all the business data for all approved OrcaStars verified businesses.|Madelyn|In Progress|
 |2.|API integration with Android app|The web application communicates with the Android app to share data - Connection between database and app|Will|In Progress|
-|6.|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Matin|In Progress|
-|8.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
-|21.|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|Final Review|
-|12.|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Nathan|TBC|
-|15.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|TBC|
-|16.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
-|17.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|In Progress|
-|18.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
-|20.|Learn TDD|Learning how TDD is used in Web Applications with the goal to be confident enough to apply TDD to the OrcaStars Web Application in a future issue|Edmund|In Progress|
-|9.|Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
+|3.|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Matin|In Progress|
+|4.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Matin|TBC|
+|5.|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|Final Review|
+|6.|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Nathan|TBC|
+|7.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|TBC|
+|8.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
+|9.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|In Progress|
+|10.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
+|11.|Learn TDD|Learning how TDD is used in Web Applications with the goal to be confident enough to apply TDD to the OrcaStars Web Application in a future issue|Edmund|In Progress|
+|12.|Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
 |-|Logo and image watermarks|Logos and images used in the Web Application will need a watermark over them for the time being, to indicate that OrcaStars is using a watermark until they get formal approval for using them from the businesses|Unassigned|Removed|
 
 |Completion Date|Product Name|Description|Assigned to|Status|
