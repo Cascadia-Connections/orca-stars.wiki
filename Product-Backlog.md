@@ -5,8 +5,7 @@
 |6.|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Matin|In Progress|
 |8.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
 |9.|Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
-|12.|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Unassigned|TBC|
-|13.|Research into image storage with Database|Research on the use of BOGUS to handle the use of business logos with the database of the web application|Edmund|In Progress|
+|12.|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Nathan|TBC|
 |14.|Find and use appropriate database datatypes|Investigate and research the use of appropriate data types for the data in our database|Madelyn|In Progress|
 |15.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|TBC|
 |16.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
@@ -26,5 +25,6 @@
 |MM/DD/2020|Fix github files|Hide the debug folder so that future GitHub Pull Requests don't pull unnecessary files|Edmund|Completed|
 |5/27/2020|Login Authentication Controller|Controller to form the basis for the Web Application's Login screen|Will|Completed|
 |5/27/2020|Login View Model|The View Model to form the basis for the Web Application's Login screen|Matin|Completed|
-|5/27/2020|Store Logo file upload and appearing on confirmation screen|Allow the application to upload a store image to the application and appear on a confirmation screen|Edmund|In Progress|
+|5/27/2020|Store Logo file upload and appearing on confirmation screen|Allow the application to upload a store image to the application and appear on a confirmation screen|Edmund|Completed|
+|13.|Research into image storage with Database|Research on the use of BOGUS to handle the use of business logos with the database of the web application|Edmund|Completed|
 
