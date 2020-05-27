@@ -2,7 +2,6 @@
 |--------|------------|-----------|-----------|------|
 |1.|Business Database|A database that will hold all the business data for all approved OrcaStars verified businesses.|Madelyn|In Progress|
 |2.|API integration with Android app|The web application communicates with the Android app to share data - Connection between database and app|Will|In Progress|
-|5.|Store Logo file upload and appearing on confirmation screen|Allow the application to upload a store image to the application and appear on a confirmation screen|Edmund|In Progress|
 |6.|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Unassigned|TBC|
 |7.|Logo and image watermarks|Logos and images used in the Web Application will need a watermark over them for the time being, to indicate that OrcaStars is using a watermark until they get formal approval for using them from the businesses|Unassigned|TBC|
 |8.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
@@ -27,3 +26,4 @@
 |MM/DD/2020|Fix github files|Hide the debug folder so that future GitHub Pull Requests don't pull unnecessary files|Edmund|Completed|
 |5/27/2020|Login Authentication Controller|Controller to form the basis for the Web Application's Login screen|Will|Completed|
 |5/27/2020|Login View Model|The View Model to form the basis for the Web Application's Login screen|Matin|Completed|
+|5/27/2020|Store Logo file upload and appearing on confirmation screen|Allow the application to upload a store image to the application and appear on a confirmation screen|Edmund|In Progress|
