@@ -19,7 +19,7 @@
 
 |Completion Date|Product Name|Description|Assigned to|Status|
 |---------------|------------|-----------|-----------|------|
-|5/27/2020|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|In Progress|
+|5/27/2020|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|Completed|
 |MM/DD/2020|Business Web Form|Creating the controller to form the basis of the web application's web form for data to be obtained from the View Model|Matin|Completed|
 |MM/DD/2020|Web Application Controller Business Model|Getting the Web Application's Web Form controller functionality to work with the corresponding View Model|Nathan|Completed|
 |5/27/2020|Business Logo file upload|Allow the application to set uploading the logo image to the application|Edmund|Complete|
