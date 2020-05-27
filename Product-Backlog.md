@@ -3,7 +3,7 @@
 |1.|Business Web Form|Creating the controller to form the basis of the web application's web form for data to be obtained from the View Model|Matin|Completed|
 |2.|Web Application Controller Business Model|Getting the Web Application's Web Form controller functionality to work with the corresponding View Model|Nathan|Completed|
 |3.|Business Database|A database that will hold all the business data for all approved OrcaStars verified businesses.|Madelyn|In Progress|
-|4.|API integration with Android app|The web application communicates with the Android app to share data|Will|TBC|
+|4.|API integration with Android app|The web application communicates with the Android app to share data - Connection between database and app|Will|In Progress|
 |5.|Business Logo file upload|Allow the application to set uploading the logo image to the application|Edmund|Complete|
 |6.|Business Logo Icon appearing on confirm form|When confirming Business details on web form, the confirm page shows the icon of the logo|Edmund|Complete|
 |7.|Store Logo file upload and appearing on confirmation screen|Allow the application to upload a store image to the application and appear on a confirmation screen|Edmund|In Progress|
