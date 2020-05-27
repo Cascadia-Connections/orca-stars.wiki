@@ -15,11 +15,11 @@
 |17.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|In Progress|
 |18.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
 |20.|Learn TDD|Learning how TDD is used in Web Applications with the goal to be confident enough to apply TDD to the OrcaStars Web Application in a future issue|Edmund|In Progress|
-|21.|Embed Map|Include a map in the confirmation page|Nathan|In Progress|
+|21.|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|Final Review|
 
 |Completion Date|Product Name|Description|Assigned to|Status|
 |---------------|------------|-----------|-----------|------|
-|5/27/2020|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|Completed|
+|5/27/2020|Embed Map|Include a map in the confirmation page|Nathan|Completed|
 |MM/DD/2020|Business Web Form|Creating the controller to form the basis of the web application's web form for data to be obtained from the View Model|Matin|Completed|
 |MM/DD/2020|Web Application Controller Business Model|Getting the Web Application's Web Form controller functionality to work with the corresponding View Model|Nathan|Completed|
 |5/27/2020|Business Logo file upload|Allow the application to set uploading the logo image to the application|Edmund|Complete|
