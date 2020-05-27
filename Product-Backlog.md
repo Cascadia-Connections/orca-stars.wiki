@@ -21,3 +21,5 @@
 |19.|Downloadable checklist|A business would have a web form to fill in their business details, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
 |20.|Fix github files|Hide the debug folder so that future GitHub Pull Requests don't pull unnecessary files|Edmund|Completed|
 |21.|Learn TDD|Learning how TDD is used in Web Applications with the goal to be confident enough to apply TDD to the OrcaStars Web Application in a future issue|Edmund|In Progress|
+|22.|Embed Map|Include a map in the confirmation page|Nathan|In Progress|
+|23.|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|In Progress|
