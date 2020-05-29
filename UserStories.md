@@ -21,3 +21,7 @@
 |User Story 6|As a business owner, I would like to be able to have access to an application form for OrcaStar Conservancy status and be able to either complete this online or print out and fill out.|
 |----------|------------------------|
 |Acceptance Criteria|I will be able to click on a link to download the OrcaStars Convervancy Checklist form or to be able to fill in the details online and send this to the OrcaStars team.|
+
+|User Story 7|As a Web Application user, I want to be able to upload either the Business or Store (or both) logos to their database.  In the case where there is no image to upload, I would like a default image to be in it's place (instead of a broken empty image/space|
+|----------|------------------------|
+|Acceptance Criteria|I will be able to click and enter an image to upload or to drag and drop an image to upload to the web application.  Any default image should represent the OrcaStars program|
