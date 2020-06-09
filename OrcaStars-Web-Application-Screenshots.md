@@ -6,3 +6,6 @@
 
 # Confirm Screenshot
 [[images/confirmScreenshot.jpg]]
+
+# Business List Screenshot
+[[images/businessListScreenshot.jpg]]
