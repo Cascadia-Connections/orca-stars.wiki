@@ -11,7 +11,7 @@
 |Precondition|None|
 |Description|The user enters a search, and all businesses that match are displayed.|
 |Post Condition|Businesses are displayed in order of best match, and then proximity to the user.|
-|Exception|If the user doesn’t put in a query, they will be prompted to do so.|
+|Exception|If the user doesnâ€™t put in a query, they will be prompted to do so.|
 
 
 |Use Case 3|Apply for Orcastar verification|
@@ -27,3 +27,10 @@
 |Description|An administrator enters the business' name into a form, and submits it to the OrcaStar database.|
 |Post Condition|The business' information is stored in the OrcaStars database.|
 |Exception|If necessary information is incomplete, the administrator will be prompted to enter the missing information.|
+
+|Use Case 5|Uploading a business image and/or store logo as part of the web form|
+|----------|------------------------|
+|Precondition|A business has been approved for the OrcaStar App.|
+|Description|An administrator selects and chooses an image/s to upload to the OrcaStar database.|
+|Post Condition|The business image and or store logo is stored in the OrcaStars database.|
+|Exception|If no image is chosen, then a default OrcaStars image is used in it's place.|
