@@ -16,7 +16,7 @@
 |Exception|If the user doesn’t put in a query, they will be prompted to do so.|
 
 
-|Use Case 3|Apply for Orca Star verification|
+|Use Case 3|Apply For Orca Star Verification|
 |----------|------------------------|
 |User|Business Owner|
 |Precondition|None|
@@ -24,7 +24,7 @@
 |Post Condition|A message is sent to the Orcastar administrator in charge of applications that a new application is available.|
 |Exception|If the application is incomplete the business will be prompted to enter the missing information.|
 
-|Use Case 4|Entering and saving business data via web form|
+|Use Case 4|Entering And Saving Business Info Via Web Form|
 |----------|------------------------|
 |User|Administrator|
 |Precondition|A business has been approved for the OrcaStar App.|
@@ -32,7 +32,7 @@
 |Post Condition|The business' information is stored in the OrcaStars database.|
 |Exception|If necessary information is incomplete, the administrator will be prompted to enter the missing information.|
 
-|Use Case 5|Uploading a business image and/or store logo as part of the web form|
+|Use Case 5|Uploading a Business Image and/or Store Logo To the Web Form|
 |----------|------------------------|
 |User|Administrator|
 |Precondition|A business has been approved for the OrcaStar App.|
