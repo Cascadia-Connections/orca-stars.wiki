@@ -1,4 +1,4 @@
-|Use Case 1|View Orcastar Businesses|
+|Use Case 1|View Orcastar Businesses On Mobile App|
 |----------|------------------------|
 |User|Mobile App|
 |Precondition|None|
@@ -7,7 +7,7 @@
 |Exception|If null is passed for the business name and category then an exception will be thrown.|
 
 
-|Use Case 2|Search for Businesses|
+|Use Case 2|Search for Businesses On Web Application|
 |----------|------------------------|
 |User|Administrator|
 |Precondition|None|
@@ -16,7 +16,7 @@
 |Exception|If the user doesn’t put in a query, they will be prompted to do so.|
 
 
-|Use Case 3|Apply for Orcastar verification|
+|Use Case 3|Apply for Orca Star verification|
 |----------|------------------------|
 |User|Business Owner|
 |Precondition|None|
@@ -24,7 +24,7 @@
 |Post Condition|A message is sent to the Orcastar administrator in charge of applications that a new application is available.|
 |Exception|If the application is incomplete the business will be prompted to enter the missing information.|
 
-|Use Case 4|Entering and saving business data into the database|
+|Use Case 4|Entering and saving business data to the database|
 |----------|------------------------|
 |User|Administrator|
 |Precondition|A business has been approved for the OrcaStar App.|
