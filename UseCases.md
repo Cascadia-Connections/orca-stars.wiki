@@ -9,7 +9,7 @@
 
 |Use Case 2|Search for Businesses|
 |----------|------------------------|
-|User|Mobile App|
+|User|Administrator|
 |Precondition|None|
 |Description|The user enters a search, and all businesses that match are displayed.|
 |Post Condition|Businesses are displayed in order of best match, and then proximity to the user.|
