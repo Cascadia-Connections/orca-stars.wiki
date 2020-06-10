@@ -24,7 +24,7 @@
 |Post Condition|A message is sent to the Orcastar administrator in charge of applications that a new application is available.|
 |Exception|If the application is incomplete the business will be prompted to enter the missing information.|
 
-|Use Case 4|Entering and saving business data to the database|
+|Use Case 4|Entering and saving business data via web form|
 |----------|------------------------|
 |User|Administrator|
 |Precondition|A business has been approved for the OrcaStar App.|
