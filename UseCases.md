@@ -1,9 +1,9 @@
 |Use Case 1|View Orcastar Businesses|
 |----------|------------------------|
 |Precondition|None|
-|Description|When the Web Application is opened, a list of all verified Orcastar businesses should be shown.|
-|Post Condition|All businesses show in order of proximity to the user, then alphabetically.|
-|Exception|If the user changes the order they want the businesses displayed, it will be ordered accordingly.|
+|Description|When a user searches using the Mobile Application for a business name and or category, the Web Application can receive the url request and use that data to query the database and return matching businesses as a Json format string. |
+|Post Condition|A Json string or strings is returned containing all business information that can then be received and parsed by the Mobile Application.|
+|Exception|If null is passed for the business name and category then an exception will be thrown.|
 
 
 |Use Case 2|Search for Businesses|
