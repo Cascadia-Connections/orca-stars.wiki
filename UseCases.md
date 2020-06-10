@@ -2,7 +2,7 @@
 |----------|------------------------|
 |User|Mobile App|
 |Precondition|None|
-|Description|When a user searches using the Mobile Application for a business name and or category, the Web Application can receive the url request for that search and use the business name and or category to query the database and return matching businesses as a Json format string. |
+|Description|When the Mobile App searches for a business via API, the Web Application can receive the URL request for that search and use the business name, category, or other filter to query the database and return matching businesses as a Json format string. |
 |Post Condition|A Json string or strings is returned containing all business information that can then be received and parsed by the Mobile Application.|
 |Exception|If null is passed for the business name and category then an exception will be thrown.|
 
