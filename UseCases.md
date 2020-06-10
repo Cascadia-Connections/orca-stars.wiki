@@ -1,5 +1,6 @@
 |Use Case 1|View Orcastar Businesses|
 |----------|------------------------|
+|User|Mobile App|
 |Precondition|None|
 |Description|When a user searches using the Mobile Application for a business name and or category, the Web Application can receive the url request for that search and use the business name and or category to query the database and return matching businesses as a Json format string. |
 |Post Condition|A Json string or strings is returned containing all business information that can then be received and parsed by the Mobile Application.|
@@ -8,6 +9,7 @@
 
 |Use Case 2|Search for Businesses|
 |----------|------------------------|
+|User|Mobile App|
 |Precondition|None|
 |Description|The user enters a search, and all businesses that match are displayed.|
 |Post Condition|Businesses are displayed in order of best match, and then proximity to the user.|
@@ -16,6 +18,7 @@
 
 |Use Case 3|Apply for Orcastar verification|
 |----------|------------------------|
+|User|Business Owner|
 |Precondition|None|
 |Description|A business enters information about their business, and applies for Orcastar verification.|
 |Post Condition|A message is sent to the Orcastar administrator in charge of applications that a new application is available.|
@@ -23,6 +26,7 @@
 
 |Use Case 4|Entering and saving business data into the database|
 |----------|------------------------|
+|User|Administrator|
 |Precondition|A business has been approved for the OrcaStar App.|
 |Description|An administrator enters the business' name into a form, and submits it to the OrcaStar database.|
 |Post Condition|The business' information is stored in the OrcaStars database.|
@@ -30,6 +34,7 @@
 
 |Use Case 5|Uploading a business image and/or store logo as part of the web form|
 |----------|------------------------|
+|User|Administrator|
 |Precondition|A business has been approved for the OrcaStar App.|
 |Description|An administrator selects and chooses an image/s to upload to the OrcaStar database.|
 |Post Condition|The business image and or store logo is stored in the OrcaStars database.|
