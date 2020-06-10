@@ -6,6 +6,7 @@
 |3.|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
 |4.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
 |5.|Downloadable checklist|A business would have a web form to fill in their business detais, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
+|6.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|Incomplete/Needs Confirmation|
 
 |Completion Date|Product Name|Description|Assigned to|Status|
 |---------------|------------|-----------|-----------|------|
@@ -21,7 +22,6 @@
 |5/27/2020|Research into image storage with Database|Research on the use of BOGUS to handle the use of business logos with the database of the web application|Edmund|Completed|
 |5/27/2020|Find and use appropriate database datatypes|Investigate and research the use of appropriate data types for the data in our database|Madelyn|Completed|
 |6/01/2020|Learn TDD|Learning how TDD is used in Web Applications with the goal to be confident enough to apply TDD to the OrcaStars Web Application in a future issue|Edmund|Completed|
-|6/09/2020|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|Incomplete/Needs Confirmation|
 |6/10/2020|View for displaying list of businesses in Web Application|View to show a list of Orcastars approved businesses with options to edit / remove them from the database|Edmund|Completed|
 |6/10/2020|Add Form Validation|Make sure the form is completed before it is submitted for confirmation|Nathan|Completed|
 |6/10/2020|Business Database|A database that will hold all the business data for all approved OrcaStars verified businesses.|Madelyn|Completed|
