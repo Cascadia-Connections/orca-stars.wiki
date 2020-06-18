@@ -1,12 +1,15 @@
 |Priority|Product Name|Description|Assigned to|Status|
 |--------|------------|-----------|-----------|------|
-|xxx.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Matin|In Progress|
-|1.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|Check with David|
-|2.|Login communicated controller|description - authentication/authorization|Unassigned|TBC|
-|3.|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
-|4.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
-|5.|Downloadable checklist|A business would have a web form to fill in their business detais, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
-|6.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|Incomplete/Needs Confirmation|
+|---.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Matin|In Progress|
+|1.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
+|2.|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Unassigned|TBC|
+|3.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|Check with David|
+|4.|Login communicated controller|description - authentication/authorization|Unassigned|TBC|
+|5.|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
+|6.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
+|7.|Downloadable checklist|A business would have a web form to fill in their business detais, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
+|8.|Add Spellcheck to form|Add spellchecker to the business application form for fields like description.|Unassigned|TBC|
+|9.|Terms and Conditions Document|When businesses sign up for OrcaStars Conservancy, they must review a terms and conditions document where they give consent for the OrcaStars Conservancy group use of their business name, logo, etc on their website|Edmund|Incomplete/Needs Confirmation|
 
 |Completion Date|Product Name|Description|Assigned to|Status|
 |---------------|------------|-----------|-----------|------|
