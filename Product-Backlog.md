@@ -1,10 +1,10 @@
 |Priority|Product Name|Description|Assigned to|Status|
 |--------|------------|-----------|-----------|------|
+|1.|Login communicated controller|description - authentication/authorization|Unassigned|TBC|
 |---.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
-|1.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
-|2.|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Unassigned|TBC|
-|3.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|Will this be used?|
-|4.|Login communicated controller|description - authentication/authorization|Unassigned|TBC|
+|2.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
+|3.|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Unassigned|TBC|
+|4.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|Will this be used?|
 |5.|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
 |6.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
 |7.|Downloadable checklist|A business would have a web form to fill in their business detais, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
