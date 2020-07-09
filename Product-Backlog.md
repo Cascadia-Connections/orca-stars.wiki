@@ -1,8 +1,8 @@
 |Priority|Product Name|Description|Assigned to|Status|
 |--------|------------|-----------|-----------|------|
 |1.|Login communicated controller|description - authentication/authorization|Unassigned|TBC|
-|---.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
 |2.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
+|---.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
 |3.|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Unassigned|TBC|
 |4.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|Will this be used?|
 |5.|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
