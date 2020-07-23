@@ -31,3 +31,4 @@
 |6/10/2020|Package information for API integration with Android app|Web application will be set up to accept API URLs in the application|Will|Completed|
 |6/10/2020|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Matin|Completed|
 |6/10/2020|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Madelyn and Will|Completed|
+|7/23/2020|Use Business ID to Pass Data|Pass business information by Business ID, and update the SearchResults page to View Update and Delete businesses from the database|Nathan|Being Reviewed|
