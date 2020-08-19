@@ -1,6 +1,6 @@
 |Priority|Product Name|Description|Assigned to|Status|
 |--------|------------|-----------|-----------|------|
-|1.|Login communicated controller|description - authentication/authorization|Unassigned|TBC|
+|1.|Login communicated controller|description - authentication/authorization|Madelyn|In Progress|
 |2.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
 |---.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
 |3.|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Unassigned|TBC|
