@@ -8,7 +8,7 @@ Breakdown of the Web Application:
 * [Confirm Display](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#confirm-display)
 * [Searching for a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#searching-for-a-business)
 * [Search Results](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#search-results)
-* [Viewing a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#viewing-a-business)
+* [Viewing a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#viewing-a-business)
 * [Updating a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#updating-a-business)
 * [Deleting a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#deleting-a-business)
 
