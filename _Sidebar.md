@@ -2,6 +2,7 @@
 ## Orcastars
 ## Overview
 - [Home](https://github.com/Cascadia-Connections/orca-stars/wiki)
+- [How to use the Web Application]
 - [OrcaStars Web Applications Screenshots](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Web-Application-Screenshots)
 - [Product Backlog](https://github.com/Cascadia-Connections/orca-stars/wiki/Product-Backlog)
 - [Use Cases](https://github.com/Cascadia-Connections/orca-stars/wiki/UseCases)
