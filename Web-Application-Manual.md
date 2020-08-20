@@ -1,16 +1,16 @@
 ## This Web Application was designed and built through ASP.NET Core and Visual Studios, using C#, HTML, CSS and Javascript.
 
 Breakdown of the Web Application:
-* [Login Page](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#login-page)
-* [Register a new user](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#how-to-register-a-new-account)
-* [Index Page](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#index-page)
-* [Adding a business form](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#how-to-add-a-business)
-* [Confirm Display](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#confirm-display)
-* [Searching for a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#searching-for-a-business)
-* [Search Results](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#search-results)
+* [Login Page](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#login-page)
+* [Register a new user](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#how-to-register-a-new-account)
+* [Index Page](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#index-page)
+* [Adding a business form](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#how-to-add-a-business)
+* [Confirm Display](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#confirm-display)
+* [Searching for a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#searching-for-a-business)
+* [Search Results](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#search-results)
 * [Viewing a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#viewing-a-business)
-* [Updating a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#updating-a-business)
-* [Deleting a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#deleting-a-business)
+* [Updating a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#updating-a-business)
+* [Deleting a business](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#deleting-a-business)
 
 
 # Login Page
