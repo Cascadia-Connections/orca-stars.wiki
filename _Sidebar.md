@@ -7,7 +7,7 @@
 - [Product Backlog](https://github.com/Cascadia-Connections/orca-stars/wiki/Product-Backlog)
 - [Use Cases](https://github.com/Cascadia-Connections/orca-stars/wiki/UseCases)
 - [User Stories](https://github.com/Cascadia-Connections/orca-stars/wiki/UserStories)
-- [OrcaStars Web Application API](https://github.com/Cascadia-Connections/orca-stars/wiki/API)
+- [OrcaStars Web Application API](https://github.com/Cascadia-Connections/orca-stars/wiki/the-OrcaStars-Web-Application-API)
 
 ## Documents
 - [OrcaStars Checklist](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Checklist)
