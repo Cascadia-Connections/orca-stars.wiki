@@ -46,7 +46,7 @@ If an image is not used, either for the Business Logo or Store Image, then a def
 # Confirm Display
 On submission of a business form, you will be greeted with a confirmation page.  Here, you are given the option to review the data you have entered in for a business.  If there is information that has been entered incorrectly, at the bottom of the page is a **Make Changes** button which will take you back to the business form in order to process changes.  Otherwise, if all the information is correct, you can save the business to the database with the **Confirm Business** button.
 
-Please note, even if you confirm the business and realize later on that you missed out something for a business, you can still [update the business information from the Update page](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/_edit#update) (see the Update section later in this manual)
+Please note, even if you confirm the business and realize later on that you missed out something for a business, you can still [update the business information from the Update page](https://github.com/Cascadia-Connections/orca-stars/wiki/Web-Application-Manual/#update) (see the Update section later in this manual)
 
 # Searching for a business
 To search from a business, you can either click the **Business Search** button from the index page or click the **Search** option from the navigation bar.  From here, you will be given 3 search parameters to use to search for a business.  You could search via:
