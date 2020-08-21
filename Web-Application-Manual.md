@@ -71,8 +71,10 @@ Just beneath the navigation bar is the search filter again.  This allows you to 
 On the right of each business are the **View**, **Update** and **Delete** options in which to modify the business data further.
 
 ## Viewing a business
+Clicking on this button take you straight to a view of the business to view information about it.
 
 ## Updating a business
+Clicking on this enables you to make changes to a business, where you can change any information about it, from the Contact name, address, images, etc.
 
 ## Deleting a business
 To delete a business, navigate from the **Index Page** to the **Search view**.  You can either enter in the name of a business, or view all businesses and then hit search.  This will bring you to the **Search Results page** where you can browse and select a business.  Next to each business are the options to **View / Update / Delete**.  Select **Delete**.  On the next page, the system will ask you to confirm your decision to delete the business.  Once deleted, the business and all data related to it will be permanently removed from the database.  
