@@ -27,17 +27,17 @@ Across the navigation bar at the top, you'll find navigation options to go to th
 Adding a business to the database can be done by going to the **Form** section of the web application.  Once here, you will be able to add a variety of information for the business, including:
 
 * **_Contact's First Name and Last Name_**
-* **_Contact's Phone Number_**
+* **_Contact's 10-Digit Phone Number_**
 * **_Contact's Email_**
 * **_Business Name_**
 * **_Description of the business_**
-* Business Phone number
+* 10-Digit Business Phone number
 * **_Category for the business_**
 * Business Website
 * Business Opening/Closing times
 * **_Business Address, including the City, State and Country_**
 * Business Social Media information
-* Business Images
+* Business Images including a Logo and a picture of the Store
 
 Notice in the above, everything that is in bold is a required field for the application.  If the data fields are not filled in, the web application will fail to submit your business application to the database.  You will be given a warning from the system to let you know which information is missing to enable you to fill in those sections and submit the form again.
 
