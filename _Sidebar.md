@@ -14,4 +14,4 @@
 - [OrcaStars Flyer](https://github.com/Cascadia-Connections/orca-stars/wiki/OrcaStars-Flyer)
 - [Terms and Conditions](https://github.com/Cascadia-Connections/orca-stars/wiki/TermsAndConditions)
 - [Prototypes](https://github.com/Cascadia-Connections/orca-stars/wiki/Prototypes)
-- [Presentation Slides](https://github.com/Cascadia-Connections/orca-stars/Previous-Development-Team-Documentation-of-Work-on-the-Orcastars-Web-Application)
+- [Presentation Slides](https://github.com/Cascadia-Connections/orca-stars/wiki/Previous-Development-Team-Documentation-of-Work-on-the-Orcastars-Web-Application)
