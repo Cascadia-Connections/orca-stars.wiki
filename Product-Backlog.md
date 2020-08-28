@@ -1,11 +1,10 @@
 |Priority|Product Name|Description|Assigned to|Status|
 |--------|------------|-----------|-----------|------|
-|1.|Login communicated controller|description - authentication/authorization|Madelyn|In Progress|
-|2.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
-|---.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
-|3.|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Unassigned|TBC|
+|1.|Link Mobile app and Database|The mobile app needs to draw information from the database to display to the users.|Unassigned|TBC|
+|2.|Make images be stored on a Blob|Currently, the web application will store images on a local database, or on the Azure database.  But in the long run, this will cause issues and thus the code will need to ensure that images are stored and can be accessed on a Blob instead|Unassigned|TBC|
+|3.|Adding 'OrcaStar of the Month' to the database|The web application does not store or make a reference to who is the OrcaStar of the month.  This will need to be added in, discussed with the OrcaStars team as well for the appropriate place and use of this variable.|Unassigned|TBC|
 |4.|Map of OrcaStars clients|To reveal on a map the location of all OrcaStars Conservancy members|Unassigned|Will this be used?|
-|5.|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Unassigned|TBC|
+|5.|Business page View Model/View in the web application|When accessing the database as an admin, the user should be able to select and have the application show a/the business in an appropriate view|Unassigned|TBC|
 |6.|Email notification of new business application|A notification that lets the OrcaStars Conservancy group know when a business has completed and requested a site visit as part of their application for OrcaStars Conservancy status|Unassigned|TBC|
 |7.|Downloadable checklist|A business would have a web form to fill in their business detais, an option to download the 'checklist'. When this form is completed, a notification goes to the orcastars conservancy team to let them know of a pending application, so that they can go out to view the site. Once approved, the data is submitted to the database, if disapproved, the application is gotten rid of.|Unassigned|TBC|
 |8.|Add Spellcheck to form|Add spellchecker to the business application form for fields like description.|Unassigned|TBC|
@@ -32,3 +31,6 @@
 |6/10/2020|Option to enter in a name of a social media company|When entering social media details as part of the Business information the web form, there should be another option to enter in the name of a social media company|Matin|Completed|
 |6/10/2020|Use and Retrieval of business data|Research ways in how the business data is retrieved and accessed from the database and used throughout the application|Madelyn and Will|Completed|
 |7/23/2020|Use Business ID to Pass Data|Pass business information by Business ID, and update the SearchResults page to View Update and Delete businesses from the database|Nathan|Completed|
+|8/26/2020|Login communicated controller|description - authentication/authorization|Madelyn|Complete|
+|8/27/2020|Host Database on Azure|Put the database onto a server that can communicate with the mobile apps.|Nathan/Madeline/Edmund/Adele|Complete|
+|8/27/2020|Individual Business landing page|Each OrcaStars verified business with have their own landing page and description of their company which they will be able to modify and edit themselves.|Nathan|Complete|
